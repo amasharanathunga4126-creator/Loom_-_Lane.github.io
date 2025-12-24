@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Loom & Lane</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo">
+                <i class="fas fa-palette"></i>
+                <div>
+                    <h1>Loom & Lane</h1>
+                    <p>SRI LANKA</p>
+                </div>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#branches">Branches</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="action-icons">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <i class="fas fa-search" id="search-icon"></i>
+            </div>
+            <i class="fas fa-sun" id="theme-toggle"></i>
+            <i class="fas fa-heart" id="wishlist-link"> <span id="wishlist-count">0</span></i>
+            <i class="fas fa-shopping-cart" id="cart-link"> <span id="cart-count">0</span></i>
+        </div>
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <h2>Menu</h2>
+            <button id="mobile-nav-close"><i class="fas fa-times"></i></button>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="index.html#categories">Categories <i class="fas fa-chevron-right"></i></a></li>
+            <li><a href="index.html#branches">Branches</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </div>
+
+    <div id="mobile-nav-overlay"></div>
+
+    <section class="product-detail">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="product.html">Products</a> / <span id="product-name"></span>
+        </div>
+        <div class="product-content">
+            <div class="product-image">
+                <img id="product-img" src="" alt="">
+                <span class="featured" id="featured-label"></span>
+            </div>
+            <div class="product-details-card">
+                <div class="detail-item">
+                    <strong>SKU:</strong> <span id="product-sku"></span>
+                </div>
+                <div class="detail-item">
+                    <strong>Category:</strong> <span id="product-category"></span>
+                </div>
+            </div>
+            <div class="product-info">
+                <h1 id="product-title"></h1>
+                <div class="rating" id="product-rating"></div>
+                <p class="price" id="product-price"></p>
+                <p class="stock-status" id="product-stock">In Stock</p>
+                <p class="description" id="product-description"></p>
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="details">Details</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                </div>
+                <div class="tab-content">
+                    <div id="details" class="tab-pane active">
+                        <h3>Product Details</h3>
+                        <p id="details-description"></p>
+                        <ul id="details-bullets">
+                            <li>Handcrafted by skilled Sri Lankan artisans</li>
+                            <li>Premium quality materials</li>
+                            <li>Traditional craftsmanship techniques</li>
+                            <li>Each piece is unique</li>
+                            <li>Supports local communities</li>
+                        </ul>
+                    </div>
+                    <div id="shipping" class="tab-pane">
+                        <h3>Shipping Information</h3>
+                        <p>We offer free shipping on all orders over LKR 10,000. Standard delivery takes 3-5 business days within Sri Lanka. International shipping is available with rates calculated at checkout.</p>
+                    </div>
+                    <div id="reviews" class="tab-pane">
+                        <h3>Customer Reviews</h3>
+                        <p id="reviews-summary"></p>
+                        <div id="reviews-list"></div>
+                    </div>
+                </div>
+                <div class="quantity-selector">
+                    <button id="decrease-qty">-</button>
+                    <span id="quantity">1</span>
+                    <button id="increase-qty">+</button>
+                </div>
+                <div class="action-buttons">
+                    <button id="add-to-cart-detail">Add to Cart</button>
+                    <button id="wishlist-btn"><i class="fas fa-heart"></i></button>
+                    <button id="share-btn"><i class="fas fa-share"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column brand-identity">
+                <div class="logo">
+                    <i class="fas fa-palette"></i>
+                    <div>
+                        <h1>Loom & Lane</h1>
+                        <p>SRI LANKA</p>
+                    </div>
+                </div>
+                <p>Specializing in Sri Lankan handicrafts, home decoration, and artisan products since 1995.</p>
+            </div>
+            <div class="footer-column quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="index.html#branches">Branches</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column customer-service">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-us">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> +94 11 234 5678</p>
+                <p><i class="fas fa-envelope"></i> info@loomandlane.lk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Colombo, Sri Lanka</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/loomandlane" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com/loomandlane" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/loomandlane" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Loom & Lane. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="chat-bot" class="chat-bot">
+        <button id="chat-toggle" class="fab"><i class="fas fa-comment"></i></button>
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <div>
+                    <h3>Loom & Lane Support</h3>
+                    <p>We're here to help!</p>
+                </div>
+                <button id="chat-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">Hello! Welcome to Loom & Lane. How can I assist you today?</div>
+            </div>
+            <div class="quick-options">
+                <button>Product information</button>
+                <button>Shipping details</button>
+                <button>Store locations</button>
+                <button>Return policy</button>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <p>Subtotal: LKR <span id="cart-subtotal">0.00</span></p>
+                <p>Shipping: Free</p>
+                <p><strong>Total: LKR <span id="cart-total">0.00</span></strong></p>
+            </div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+            <button id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content wishlist-modal">
+            <span class="close">&times;</span>
+            <h2>My Wishlist</h2>
+            <div id="wishlist-items"></div>
+            <div id="empty-wishlist" class="empty-wishlist">
+                <i class="fas fa-heart"></i>
+                <p>Your wishlist is empty</p>
+                <p>Browse our products and add items you love!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="customer-modal" class="modal">
+        <div class="modal-content customer-modal">
+            <span class="close" id="customer-close">&times;</span>
+            <h2>Customer Details</h2>
+            <form id="customer-form">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-phone">Telephone Number</label>
+                    <input type="tel" id="customer-phone" placeholder="+94 XX XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" required>
+                </div>
+                <button type="submit" id="continue-to-payment-btn">Continue to Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="close" id="payment-close">&times;</span>
+            <h2>Payment Details</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="billing-address">Billing Address</label>
+                    <textarea id="billing-address" required></textarea>
+                </div>
+                <button type="submit" id="pay-btn">Complete Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+
+        // Load product details
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = parseInt(urlParams.get('id'));
+        const product = products.find(p => p.id === productId);
+
+        // Quantity selector
+        let quantity = 1;
+        function updatePrice() {
+            if (product) {
+                document.getElementById('product-price').textContent = `LKR ${(product.price * quantity).toLocaleString()}`;
+            }
+        }
+
+        if (product) {
+            document.getElementById('product-name').textContent = product.name;
+            document.getElementById('product-img').src = product.img.replace('w=300&h=200', 'w=600&h=400'); // Larger image
+            document.getElementById('product-img').alt = product.name;
+            if (product.featured) {
+                document.getElementById('featured-label').style.display = 'block';
+            }
+            document.getElementById('product-title').textContent = product.name;
+            document.getElementById('product-rating').innerHTML = `${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5 - Math.floor(product.rating))} ${product.rating} (${product.reviews} reviews)`;
+            document.getElementById('product-description').textContent = 'Traditional Sri Lankan handwoven wall hanging with intricate patterns';
+            document.getElementById('product-sku').textContent = `HD-${product.id.toString().padStart(3, '0')}`;
+            document.getElementById('product-category').textContent = product.category;
+            document.getElementById('product-availability').textContent = 'In Stock';
+            updatePrice();
+
+            document.getElementById('decrease-qty').addEventListener('click', () => {
+                if (quantity > 1) {
+                    quantity--;
+                    document.getElementById('quantity').textContent = quantity;
+                    updatePrice();
+                }
+            });
+            document.getElementById('increase-qty').addEventListener('click', () => {
+                quantity++;
+                document.getElementById('quantity').textContent = quantity;
+                updatePrice();
+            });
+        } else {
+            // If product not found, redirect or show error
+            document.querySelector('.product-detail').innerHTML = '<p>Product not found.</p>';
+        }
+
+        // Add to cart
+        if (product) {
+            document.getElementById('add-to-cart-detail').addEventListener('click', () => {
+                let item = cart.find(i => i.name === product.name);
+                if (item) {
+                    item.quantity += quantity;
+                } else {
+                    cart.push({ name: product.name, price: product.price, img: product.img, quantity: quantity });
+                }
+                updateCart();
+                showNotification('✓ Added to cart!');
+            });
+        }
+
+        // Wishlist and Share placeholders
+        if (product) {
+            document.getElementById('wishlist-btn').addEventListener('click', () => {
+                showNotification('Added to wishlist!');
+            });
+            document.getElementById('share-btn').addEventListener('click', () => {
+                navigator.share ? navigator.share({ title: product.name, url: window.location.href }) : showNotification('Share link copied!');
+            });
+        }
+
+        // Tab functionality
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabPanes = document.querySelectorAll('.tab-pane');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons and panes
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabPanes.forEach(pane => pane.classList.remove('active'));
+
+                // Add active class to clicked button and corresponding pane
+                button.classList.add('active');
+                const tabId = button.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Populate tab content
+        if (product) {
+            // Details tab
+            const detailsList = product.details.map(detail => `<li>${detail}</li>`).join('');
+            document.getElementById('details').innerHTML = `
+                <h3>Product Details</h3>
+                <p>${product.name} - A beautiful piece of Sri Lankan craftsmanship.</p>
+                <ul>${detailsList}</ul>
+            `;
+
+            // Shipping tab
+            document.getElementById('shipping').innerHTML = `
+                <h3>Shipping Information</h3>
+                <div class="shipping-info">
+                    <p><strong>Delivery Time:</strong> 3-5 business days within Sri Lanka</p>
+                    <p><strong>Shipping Cost:</strong> Free shipping on orders over LKR 10,000</p>
+                    <p><strong>International Shipping:</strong> Available. Contact us for rates.</p>
+                    <p><strong>Returns:</strong> 30-day return policy on unused items</p>
+                </div>
+            `;
+
+            // Reviews tab
+            document.getElementById('reviews').innerHTML = `
+                <h3>Customer Reviews</h3>
+                <div class="reviews-list">
+                    <div class="review">
+                        <div class="review-header">
+                            <span class="reviewer-name">Customer 1</span>
+                            <span class="review-rating">${'★'.repeat(5)}</span>
+                        </div>
+                        <p class="review-text">Beautiful craftsmanship and excellent quality. Highly recommended!</p>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                    <div class="review">
+                        <div class="review-header">
+                            <span class="reviewer-name">Customer 2</span>
+                            <span class="review-rating">${'★'.repeat(5)}</span>
+                        </div>
+                        <p class="review-text">Beautiful craftsmanship and excellent quality. Highly recommended!</p>
+                        <span class="review-date">1 month ago</span>
+                    </div>
+                    <div class="review">
+                        <div class="review-header">
+                            <span class="reviewer-name">Customer 3</span>
+                            <span class="review-rating">${'★'.repeat(5)}</span>
+                        </div>
+                        <p class="review-text">Beautiful craftsmanship and excellent quality. Highly recommended!</p>
+                        <span class="review-date">3 weeks ago</span>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

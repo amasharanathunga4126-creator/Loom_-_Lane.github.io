@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Loom & Lane</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo">
+                <i class="fas fa-palette"></i>
+                <div>
+                    <h1>Loom & Lane</h1>
+                    <p>SRI LANKA</p>
+                </div>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#branches">Branches</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="action-icons">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <i class="fas fa-search" id="search-icon"></i>
+            </div>
+            <i class="fas fa-sun" id="theme-toggle"></i>
+            <i class="fas fa-heart" id="wishlist-link"> <span id="wishlist-count">0</span></i>
+            <i class="fas fa-shopping-cart" id="cart-link"> <span id="cart-count">0</span></i>
+        </div>
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <h2>Menu</h2>
+            <button id="mobile-nav-close"><i class="fas fa-times"></i></button>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#categories">Categories <i class="fas fa-chevron-right"></i></a></li>
+            <li><a href="index.html#branches">Branches</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </div>
+
+    <div id="mobile-nav-overlay"></div>
+
+    <section class="product-listing">
+        <div class="sidebar">
+            <h3>Filters</h3>
+            <input type="text" id="search" placeholder="Search products...">
+            <div class="filter-group">
+                <h4>Categories</h4>
+                <label><input type="checkbox" value="Home Decoration"> Home Decoration</label>
+                <label><input type="checkbox" value="Wooden Crafts"> Wooden Crafts</label>
+                <label><input type="checkbox" value="Porcelain Items"> Porcelain Items</label>
+                <label><input type="checkbox" value="Flower Arrangements"> Flower Arrangements</label>
+                <label><input type="checkbox" value="Accessories"> Accessories</label>
+            </div>
+            <div class="filter-group">
+                <h4>Price Range</h4>
+                <input type="number" id="min-price" placeholder="Min">
+                <input type="number" id="max-price" placeholder="Max">
+            </div>
+            <label><input type="checkbox" id="in-stock"> In Stock Only</label>
+            <button id="clear-filters">Clear All Filters</button>
+        </div>
+        <div class="main-content">
+            <div class="product-header">
+                <h2>Our Products</h2>
+                <p id="collection-count">Discover our collection of 41 handcrafted items</p>
+                <span id="product-count">0 items</span>
+                <select id="sort">
+                    <option value="name">Sort by Name</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Rating</option>
+                </select>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column brand-identity">
+                <div class="logo">
+                    <i class="fas fa-palette"></i>
+                    <div>
+                        <h1>Loom & Lane</h1>
+                        <p>SRI LANKA</p>
+                    </div>
+                </div>
+                <p>Specializing in Sri Lankan handicrafts, home decoration, and artisan products since 1995.</p>
+            </div>
+            <div class="footer-column quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="index.html#branches">Branches</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column customer-service">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-us">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> +94 11 234 5678</p>
+                <p><i class="fas fa-envelope"></i> info@loomandlane.lk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Colombo, Sri Lanka</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/loomandlane" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com/loomandlane" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/loomandlane" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Loom & Lane. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="chat-bot" class="chat-bot">
+        <button id="chat-toggle" class="fab"><i class="fas fa-comment"></i></button>
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <div>
+                    <h3>Loom & Lane Support</h3>
+                    <p>We're here to help!</p>
+                </div>
+                <button id="chat-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">Hello! Welcome to Loom & Lane. How can I assist you today?</div>
+            </div>
+            <div class="quick-options">
+                <button>Product information</button>
+                <button>Shipping details</button>
+                <button>Store locations</button>
+                <button>Return policy</button>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <p>Subtotal: LKR <span id="cart-subtotal">0.00</span></p>
+                <p>Shipping: Free</p>
+                <p><strong>Total: LKR <span id="cart-total">0.00</span></strong></p>
+            </div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+            <button id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content wishlist-modal">
+            <span class="close">&times;</span>
+            <h2>My Wishlist</h2>
+            <div id="wishlist-items"></div>
+            <div id="empty-wishlist" class="empty-wishlist">
+                <i class="fas fa-heart"></i>
+                <p>Your wishlist is empty</p>
+                <p>Browse our products and add items you love!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="customer-modal" class="modal">
+        <div class="modal-content customer-modal">
+            <span class="close" id="customer-close">&times;</span>
+            <h2>Customer Details</h2>
+            <form id="customer-form">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-phone">Telephone Number</label>
+                    <input type="tel" id="customer-phone" placeholder="+94 XX XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" required>
+                </div>
+                <button type="submit" id="continue-to-payment-btn">Continue to Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="close" id="payment-close">&times;</span>
+            <h2>Payment Details</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="billing-address">Billing Address</label>
+                    <textarea id="billing-address" required></textarea>
+                </div>
+                <button type="submit" id="pay-btn">Complete Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+
+        // Check URL for search query
+        const urlParams = new URLSearchParams(window.location.search);
+        const searchQuery = urlParams.get('search');
+        if (searchQuery) {
+            document.getElementById('search').value = searchQuery;
+        }
+
+        const categoryParam = urlParams.get('category');
+        if (categoryParam) {
+            const checkbox = document.querySelector(`.sidebar input[value="${categoryParam}"]`);
+            if (checkbox) {
+                checkbox.checked = true;
+            }
+        }
+
+        function showNotification(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.textContent = message;
+            document.body.appendChild(toast);
+            setTimeout(() => toast.classList.add('show'), 100);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => document.body.removeChild(toast), 300);
+            }, 3000);
+        }
+
+        let filteredProducts = [...products];
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+            filteredProducts.forEach(product => {
+                const productDiv = document.createElement('div');
+                productDiv.className = 'product';
+                productDiv.onclick = () => window.location.href = 'product-detail.html?id=' + product.id;
+                productDiv.innerHTML = `
+                    ${product.featured ? '<span class="featured">Featured</span>' : ''}
+                    <img src="${product.img}" alt="${product.name}">
+                    <h4>${product.name}</h4>
+                    <div class="rating">${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5 - Math.floor(product.rating))} (${product.rating})</div>
+                    <p>LKR ${product.price.toLocaleString()}</p>
+                `;
+                grid.appendChild(productDiv);
+            });
+            document.getElementById('product-count').textContent = `${filteredProducts.length} items`;
+            document.getElementById('collection-count').textContent = `Discover our collection of ${filteredProducts.length} handcrafted items`;
+        }
+
+        function filterProducts() {
+            const search = document.getElementById('search').value.toLowerCase();
+            const categories = Array.from(document.querySelectorAll('.sidebar input[type="checkbox"]:checked')).map(cb => cb.value);
+            const minPrice = parseFloat(document.getElementById('min-price').value) || 0;
+            const maxPrice = parseFloat(document.getElementById('max-price').value) || Infinity;
+            const inStock = document.getElementById('in-stock').checked;
+
+            filteredProducts = products.filter(product => {
+                return product.name.toLowerCase().includes(search) &&
+                       (categories.length === 0 || categories.includes(product.category)) &&
+                       product.price >= minPrice && product.price <= maxPrice &&
+                       (!inStock || true); // Assume all in stock
+            });
+            renderProducts();
+        }
+
+        function sortProducts() {
+            const sort = document.getElementById('sort').value;
+            filteredProducts.sort((a, b) => {
+                if (sort === 'name') return a.name.localeCompare(b.name);
+                if (sort === 'price-low') return a.price - b.price;
+                if (sort === 'price-high') return b.price - a.price;
+                if (sort === 'rating') return b.rating - a.rating;
+                return 0;
+            });
+            renderProducts();
+        }
+
+        document.getElementById('search').addEventListener('input', filterProducts);
+        document.querySelectorAll('.sidebar input[type="checkbox"]').forEach(cb => cb.addEventListener('change', filterProducts));
+        document.getElementById('min-price').addEventListener('input', filterProducts);
+        document.getElementById('max-price').addEventListener('input', filterProducts);
+        document.getElementById('in-stock').addEventListener('change', filterProducts);
+        document.getElementById('clear-filters').addEventListener('click', () => {
+            document.getElementById('search').value = '';
+            document.querySelectorAll('.sidebar input[type="checkbox"]').forEach(cb => cb.checked = false);
+            document.getElementById('min-price').value = '';
+            document.getElementById('max-price').value = '';
+            document.getElementById('in-stock').checked = false;
+            filteredProducts = [...products];
+            renderProducts();
+        });
+        document.getElementById('sort').addEventListener('change', sortProducts);
+
+        document.getElementById('product-grid').addEventListener('click', (e) => {
+            // Removed add-to-cart handling
+        });
+
+        filterProducts();
+    </script>
+</body>
+</html>

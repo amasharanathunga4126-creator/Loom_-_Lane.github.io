@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Loom & Lane</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo">
+                <i class="fas fa-palette"></i>
+                <div>
+                    <h1>Loom & Lane</h1>
+                    <p>SRI LANKA</p>
+                </div>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#branches">Branches</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="action-icons">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <i class="fas fa-search" id="search-icon"></i>
+            </div>
+            <i class="fas fa-sun" id="theme-toggle"></i>
+            <i class="fas fa-heart" id="wishlist-link"> <span id="wishlist-count">0</span></i>
+            <i class="fas fa-shopping-cart" id="cart-link"> <span id="cart-count">0</span></i>
+        </div>
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <h2>Menu</h2>
+            <button id="mobile-nav-close"><i class="fas fa-times"></i></button>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#categories">Categories <i class="fas fa-chevron-right"></i></a></li>
+            <li><a href="index.html#branches">Branches</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </div>
+
+    <div id="mobile-nav-overlay"></div>
+
+    <section class="about-hero">
+        <div class="about-hero-content">
+            <h1>About Loom & Lane</h1>
+            <p>Celebrating Sri Lankan craftsmanship since 1995</p>
+        </div>
+    </section>
+
+    <section class="our-story">
+        <div class="story-content">
+            <div class="story-text">
+                <h2>Our Story</h2>
+                <p>Founded in 1995, Loom & Lane began as a small family-owned shop in Colombo with a simple mission: to showcase the incredible talent of Sri Lankan artisans to the world.</p>
+                <p>Over the past 29 years, we've grown from a single store to five locations across Sri Lanka, but our commitment to quality, authenticity, and community has never wavered.</p>
+                <p>Each product in our collection is carefully selected or commissioned directly from skilled craftspeople who pour their expertise and passion into every piece. We believe in fair trade practices and maintaining the cultural integrity of traditional crafts.</p>
+                <p>Today, Loom & Lane is proud to be one of Sri Lanka's leading lifestyle brands, offering a curated selection of home décor, wooden crafts, porcelain items, flower arrangements, and accessories that bring elegance and cultural richness to homes around the world.</p>
+            </div>
+            <div class="story-images">
+                <img src="images/wooden_Crafts.jpg" alt="Wooden Craft">
+                <img src="images/porcilain_items.jpg" alt="Porcelain Item">
+                <img src="images/flower_arrs.jpg" alt="Flower Arrangement">
+                <img src="images/deco_candles.jpg" alt="Decorative Candle">
+            </div>
+        </div>
+    </section>
+
+    <section class="our-values">
+        <h2>Our Values</h2>
+        <p>The principles that guide everything we do</p>
+        <div class="values-grid">
+            <div class="value-card">
+                <i class="fas fa-award"></i>
+                <h3>Quality Craftsmanship</h3>
+                <p>Every piece is meticulously crafted by skilled artisans using traditional techniques passed down through generations.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-heart"></i>
+                <h3>Passion for Heritage</h3>
+                <p>We are dedicated to preserving and promoting Sri Lankan cultural heritage through our authentic handcrafted products.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-users"></i>
+                <h3>Community Support</h3>
+                <p>We work directly with local artisan communities, ensuring fair wages and supporting sustainable livelihoods.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Sustainable Practices</h3>
+                <p>Our commitment to the environment drives us to use eco-friendly materials and sustainable production methods.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="our-mission">
+        <h2>Our Mission</h2>
+        <p>To preserve and promote traditional Sri Lankan craftsmanship while bringing beautiful, authentic handcrafted products to homes around the world.</p>
+        <p>We strive to create a sustainable ecosystem where artisans can thrive, traditional techniques are preserved, and customers can enjoy high-quality, culturally significant products that tell the story of Sri Lanka's rich heritage.</p>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="brand-statistics">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-value">29+</div>
+                <div class="stat-label">Years in Business</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">5</div>
+                <div class="stat-label">Store Locations</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">200+</div>
+                <div class="stat-label">Artisan Partners</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">10,000+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column brand-identity">
+                <div class="logo">
+                    <i class="fas fa-palette"></i>
+                    <div>
+                        <h1>Loom & Lane</h1>
+                        <p>SRI LANKA</p>
+                    </div>
+                </div>
+                <p>Specializing in Sri Lankan handicrafts, home decoration, and artisan products since 1995.</p>
+            </div>
+            <div class="footer-column quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="index.html#branches">Branches</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column customer-service">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-us">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> +94 11 234 5678</p>
+                <p><i class="fas fa-envelope"></i> info@loomandlane.lk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Colombo, Sri Lanka</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/loomandlane" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com/loomandlane" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/loomandlane" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Loom & Lane. All rights reserved.</p>
+        </div>
+    </footer>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Loom & Lane. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="chat-bot" class="chat-bot">
+        <button id="chat-toggle" class="fab"><i class="fas fa-comment"></i></button>
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <div>
+                    <h3>Loom & Lane Support</h3>
+                    <p>We're here to help!</p>
+                </div>
+                <button id="chat-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">Hello! Welcome to Loom & Lane. How can I assist you today?</div>
+            </div>
+            <div class="quick-options">
+                <button>Product information</button>
+                <button>Shipping details</button>
+                <button>Store locations</button>
+                <button>Return policy</button>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <p>Subtotal: LKR <span id="cart-subtotal">0.00</span></p>
+                <p>Shipping: Free</p>
+                <p><strong>Total: LKR <span id="cart-total">0.00</span></strong></p>
+            </div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+            <button id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content wishlist-modal">
+            <span class="close">&times;</span>
+            <h2>My Wishlist</h2>
+            <div id="wishlist-items"></div>
+            <div id="empty-wishlist" class="empty-wishlist">
+                <i class="fas fa-heart"></i>
+                <p>Your wishlist is empty</p>
+                <p>Browse our products and add items you love!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="customer-modal" class="modal">
+        <div class="modal-content customer-modal">
+            <span class="close" id="customer-close">&times;</span>
+            <h2>Customer Details</h2>
+            <form id="customer-form">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-phone">Telephone Number</label>
+                    <input type="tel" id="customer-phone" placeholder="+94 XX XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" required>
+                </div>
+                <button type="submit" id="continue-to-payment-btn">Continue to Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="close" id="payment-close">&times;</span>
+            <h2>Payment Details</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="billing-address">Billing Address</label>
+                    <textarea id="billing-address" required></textarea>
+                </div>
+                <button type="submit" id="pay-btn">Complete Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
